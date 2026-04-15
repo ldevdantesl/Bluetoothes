@@ -148,6 +148,7 @@
 				DEVELOPMENT_TEAM = UJQW6TGS7Z;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Bluetoothes/Resources/Info.plist;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "For educational purposes";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
@@ -184,6 +185,7 @@
 				DEVELOPMENT_TEAM = UJQW6TGS7Z;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Bluetoothes/Resources/Info.plist;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "For educational purposes";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
